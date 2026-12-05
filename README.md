@@ -81,4 +81,4 @@
 
 ## Contact
 
-[punithvgowda419@gmail.com](mailto:YOUR_EMAIL) · [LINKEDIN_URL](https://www.linkedin.com/in/punith-v-gowda-661976315/) · [LeetCode](https://leetcode.com/u/Punith_v/) · [GitHub](https://github.com/punithvgowda)
+[](mailto:punithvgowda419@gmail.com) · [LINKEDIN_URL](https://www.linkedin.com/in/punith-v-gowda-661976315/) · [LeetCode](https://leetcode.com/u/Punith_v/) · [GitHub](https://github.com/punithvgowda)
