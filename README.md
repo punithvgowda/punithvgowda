@@ -18,7 +18,7 @@
   <a href="https://github.com/punithvgowda">
     <img src="https://img.shields.io/badge/GitHub-punithvgowda-181717?style=flat&logo=github"/>
   </a>
-  <a href="www.linkedin.com/in/punith-v-gowda-661976315">
+  <a href="https://www.linkedin.com/in/punith-v-gowda-661976315/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat"/>
   </a>
   <a href="https://leetcode.com/u/Punith_v/">
@@ -81,4 +81,4 @@
 
 ## Contact
 
-[Email](mailto:YOUR_EMAIL) · [LinkedIn](YOUR_LINKEDIN_URL) · [LeetCode](YOUR_LEETCODE_URL) · [GitHub](https://github.com/punithvgowda)
+[punithvgowda419@gmail.com](mailto:YOUR_EMAIL) · [LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/punith-v-gowda-661976315/)) · [LeetCode]([YOUR_LEETCODE_URL](https://leetcode.com/u/Punith_v/)) · [GitHub](https://github.com/punithvgowda)
