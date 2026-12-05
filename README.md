@@ -18,10 +18,10 @@
   <a href="https://github.com/punithvgowda">
     <img src="https://img.shields.io/badge/GitHub-punithvgowda-181717?style=flat&logo=github"/>
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="www.linkedin.com/in/punith-v-gowda-661976315">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat"/>
   </a>
-  <a href="YOUR_LEETCODE_URL">
+  <a href="https://leetcode.com/u/Punith_v/">
     <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat&logo=leetcode&logoColor=white"/>
   </a>
 </p>
@@ -75,7 +75,7 @@
 ## Work
 
 - **Nitte Vision** — AI-powered classroom attendance system using RetinaFace and ArcFace.
-- **Pet Adoption Management System** — Database-driven application using Spring Boot and MySQL.
+  
 - **Problem Solving** — 300+ days of LeetCode practice, focusing on Java and Data Structures & Algorithms.
 - **Open Source** — Exploring open-source development and collaborative software engineering.
 
